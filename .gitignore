@@ -1,5 +1,9 @@
-*.pdf
 .env
+query_log.csv
 faiss_index/
 __pycache__/
 *.pyc
+venv/
+.venv/
+.streamlit/secrets.toml
+*.pdf
